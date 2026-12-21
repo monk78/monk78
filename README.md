@@ -46,6 +46,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [CrispyCoder](https://www.crispycoder.com/) (live) | Learning site I built for software engineers: 247 animated, step-by-step lessons across Java backend, DevOps, DSA, high-level design and low-level design | JavaScript · HTML/CSS · Firebase |
 | [Stock Replenishment System](https://github.com/monk78/Stock-Replenishment-System) | Lowe's India Hackathon prototype: counts shelf stock from a photo and forecasts demand with an LSTM trained on 2.9M sales records | Python · OpenCV · Keras |
 | [Streaming Video](https://github.com/monk78/streaming-video) | Twitch-style live streaming: Google sign-in, OBS broadcast over RTMP, playback in the browser | React · Redux · Node |
 | [Online Exam Portal](https://github.com/monk78/Online-Exam-Portal) | MCQ test platform that grades candidates instantly and lets companies filter them by grade or technology | Java · JSP · MySQL |
